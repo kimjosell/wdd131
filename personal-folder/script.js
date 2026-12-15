@@ -106,8 +106,6 @@ const goBack2 = () => {
   miniHeaderSearch.style.display = "none";
   miniHeaderList.style.display = "flex";
   welcomeText.style.display = "grid";
-  // sizePokemonView2.style.display = "none";
-  // cryPokemonView2.style.display = "none";
   pushSound.play();
 };
 const getNumberOfPokemon = () => {
